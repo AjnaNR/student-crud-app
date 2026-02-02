@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "5320",
+      "name": "Ajna",
+      "email": "ajna.rasheed.njarakkattil-1@okicici",
+      "password": "123456"
+    }
+  ],
+  "students": [
+    {
+      "id": "6cff",
+      "name": "afnitha",
+      "email": "kmea@ai.com",
+      "department": "ai"
+    }
+  ]
+}

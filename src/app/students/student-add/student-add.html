@@ -1,0 +1,28 @@
+<h2>Add Student</h2>
+
+<form [formGroup]="studentForm" (ngSubmit)="onSubmit()">
+
+  <div>
+    <label>Name</label><br />
+    <input type="text" formControlName="name" />
+  </div>
+
+  <br />
+
+  <div>
+    <label>Email</label><br />
+    <input type="email" formControlName="email" />
+  </div>
+
+  <br />
+
+  <div>
+    <label>Department</label><br />
+    <input type="text" formControlName="department" />
+  </div>
+
+  <br />
+
+  <button type="submit">Save</button>
+
+</form>

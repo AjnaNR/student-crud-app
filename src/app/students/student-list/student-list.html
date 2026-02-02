@@ -1,0 +1,31 @@
+<h2>Students</h2>
+
+<a routerLink="/add-student">Add Student</a>
+
+<br /><br />
+
+<button (click)="logout()">Logout</button>
+
+<div *ngIf="students.length === 0">
+  No students found
+</div>
+
+<table *ngIf="students.length > 0" border="1" cellpadding="8">
+  <tr>
+    <th>Name</th>
+    <th>Email</th>
+    <th>Department</th>
+    <th>Actions</th>
+  </tr>
+
+  <tr *ngFor="let s of students">
+    <td>{{ s.name }}</td>
+    <td>{{ s.email }}</td>
+    <td>{{ s.department }}</td>
+    <td>
+      <a [routerLink]="['/edit-student', s.id]">Edit</a>
+      |
+      <button (click)="deleteStudent(s.id)">Delete</button>
+    </td>
+  </tr>
+</table>
